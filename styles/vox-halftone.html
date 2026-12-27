@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Why Vancouver Builds Up · Vox Documentary Editorial &amp; Relief Map</title>
-<script type="importmap">{"imports":{"three":"/engine/three.module.js"}}</script>
+<script type="importmap">{"imports":{"three":"../engine/three.module.js"}}</script>
 </head>
 <body>
 <script type="module">
 import * as THREE from "three";
-import { ExplainerStage } from "/core/runtime/stage.js";
-import { clamp, lerp, createRng, smoothstep, Easing, TAU } from "/core/runtime/motion.js";
+import { ExplainerStage } from "../core/runtime/stage.js";
+import { clamp, lerp, createRng, smoothstep, Easing, TAU } from "../core/runtime/motion.js";
 
 const shots = [
   [0, "The coast", "Water and mountains hem in Vancouver.", coast],

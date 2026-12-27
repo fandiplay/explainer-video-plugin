@@ -6,11 +6,11 @@
 </head>
 <body>
 <script type="module">
-  import { ExplainerStage } from "/core/runtime/stage.js";
-  import { TAU, Easing, createRng, lerp, smoothstep, withAlpha } from "/core/runtime/motion.js";
-  import { resolveScene, drawCutTransition } from "/core/runtime/cinema.js";
+  import { ExplainerStage } from "../core/runtime/stage.js";
+  import { TAU, Easing, createRng, lerp, smoothstep, withAlpha } from "../core/runtime/motion.js";
+  import { resolveScene, drawCutTransition } from "../core/runtime/cinema.js";
   import { computeBeatCamera, drawSpotlightBackdrop, drawBokehDust, drawLiquidGlassCard,
-    drawEnergyConduit, drawImpactFlash } from "/core/runtime/cinema-fx.js";
+    drawEnergyConduit, drawImpactFlash } from "../core/runtime/cinema-fx.js";
 
   // Older motion.js builds omit the easing used by the shared camera rig.
   Easing.easeOutSine ??= u => Math.sin(u * Math.PI / 2);

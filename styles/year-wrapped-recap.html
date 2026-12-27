@@ -6,13 +6,13 @@
 </head>
 <body>
 <script type="module">
-import { ExplainerStage } from "/core/runtime/stage.js";
-import { TAU, clamp, lerp, Easing, withAlpha } from "/core/runtime/motion.js";
-import { drawCutTransition } from "/core/runtime/cinema.js";
+import { ExplainerStage } from "../core/runtime/stage.js";
+import { TAU, clamp, lerp, Easing, withAlpha } from "../core/runtime/motion.js";
+import { drawCutTransition } from "../core/runtime/cinema.js";
 import {
   computeBeatCamera, drawSpotlightBackdrop, drawBokehDust,
   drawLiquidGlassCard, drawEnergyConduit, drawImpactFlash,
-} from "/core/runtime/cinema-fx.js";
+} from "../core/runtime/cinema-fx.js";
 
 // The camera rig expects this easing on runtime versions predating its export.
 Easing.easeOutSine ??= u => Math.sin(u * Math.PI / 2);

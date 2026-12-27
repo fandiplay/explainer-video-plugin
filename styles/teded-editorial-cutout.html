@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <title>A One-Way Ticket on the Wind</title>
-<script type="importmap">{"imports":{"three":"/engine/three.module.js"}}</script>
+<script type="importmap">{"imports":{"three":"../engine/three.module.js"}}</script>
 </head>
 <body>
 <script type="module">
-import { ExplainerStage } from '/core/runtime/stage.js';
-import { TAU, lerp, smoothstep as ease, createRng, noise2D, spring } from '/core/runtime/motion.js';
+import { ExplainerStage } from '../core/runtime/stage.js';
+import { TAU, lerp, smoothstep as ease, createRng, noise2D, spring } from '../core/runtime/motion.js';
 import { Vector2, CubicBezierCurve } from 'three';
 
 const stage = new ExplainerStage({

@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>The three-second cliff</title>
-<script type="importmap">{"imports":{"three":"/engine/three.module.js"}}</script></head>
+<script type="importmap">{"imports":{"three":"../engine/three.module.js"}}</script></head>
 <body>
 <script type="module">
-import { ExplainerStage } from "/core/runtime/stage.js";
-import { THREE, createPhysicalWorld, PhysicalMaterials, drawMonumentType, drawPhysicalCaption } from "/core/runtime/physical-world.js";
-import { smoothstep } from "/core/runtime/motion.js";
+import { ExplainerStage } from "../core/runtime/stage.js";
+import { THREE, createPhysicalWorld, PhysicalMaterials, drawMonumentType, drawPhysicalCaption } from "../core/runtime/physical-world.js";
+import { smoothstep } from "../core/runtime/motion.js";
 
 const acts = [
   ["0:03", "The three-second cliff.", "Watch where the first viewer leaves."],

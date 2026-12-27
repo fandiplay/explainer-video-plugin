@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>How Many Million-Dollar Cubes Make a Billion?</title>
-  <script type="importmap">{"imports":{"three":"/engine/three.module.js"}}</script>
+  <script type="importmap">{"imports":{"three":"../engine/three.module.js"}}</script>
 </head>
 <body>
 <script type="module">
 import * as THREE from "three";
-import { ExplainerStage } from "/core/runtime/stage.js";
-import { createPhysicalWorld, PhysicalMaterials } from "/core/runtime/physical-world.js";
-import { clamp, lerp, smoothstep, createRng, TAU } from "/core/runtime/motion.js";
+import { ExplainerStage } from "../core/runtime/stage.js";
+import { createPhysicalWorld, PhysicalMaterials } from "../core/runtime/physical-world.js";
+import { clamp, lerp, smoothstep, createRng, TAU } from "../core/runtime/motion.js";
 
 const shots = [
   { start: 0,    title: "$1 BILLION",   note: "HOW MANY CUBES?", lot: 3 },
