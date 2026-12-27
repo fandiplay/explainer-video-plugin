@@ -20,7 +20,7 @@ MIT, lihat `LICENSE`. Style dan core engine berasal dari
 (Crazy Mei); packaging plugin, driver render Python, dan aligner VO oleh Arfan Arfandi.
 
 ## Preview style
-Buka `preview.html` lewat server lokal dari root repo
-(`python3 -m http.server 8000`, lalu `localhost:8000/preview.html`).
+Preview hidup di `docs/index.html` (GitHub Pages: folder `/docs`), jadi
+AI yang membaca skill tidak ikut memuatnya.
 Mode ringan: daftar teks saja, satu style dirender sebagai satu frame statis
 pada detik pilihan (animasi mati), jadi tidak membebani HP.
