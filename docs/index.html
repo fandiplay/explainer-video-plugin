@@ -56,7 +56,7 @@ time=document.getElementById('time'),sec=document.getElementById('sec'),aspect=d
 let slug='',dur=15,timer=0;
 function seek(){const t=dur*time.value/1000;sec.textContent=t.toFixed(1)+'s / '+dur.toFixed(1)+'s';
  try{frame.contentWindow.seekTo(t)}catch(e){}}
-function load(){frame.src='https://cdn.jsdelivr.net/gh/fandiplay/explainer-video-plugin@main/styles/'+slug+'.html?aspect='+aspect.value+'&capture=1&hud=0';
+function load(){frame.src='../styles/'+slug+'.html?aspect='+aspect.value+'&capture=1&hud=0';
  frame.onload=()=>{let n=0;const iv=setInterval(()=>{try{
   if(frame.contentWindow.READY){clearInterval(iv);dur=frame.contentWindow.DUR||15;fit();seek()}
   else if(++n>100)clearInterval(iv)}catch(e){clearInterval(iv)}},100)}}
