@@ -6,12 +6,12 @@
   <title>The load test</title>
 </head>
 <body>
-<script type="importmap">{"imports":{"three":"/engine/three.module.js"}}</script>
+<script type="importmap">{"imports":{"three":"../engine/three.module.js"}}</script>
 <script type="module">
-import { ExplainerStage } from "/core/runtime/stage.js";
-import { smoothstep } from "/core/runtime/motion.js";
-import { THREE, createPhysicalWorld, PhysicalMaterials, drawMonumentType, drawPhysicalCaption } from "/core/runtime/physical-world.js";
-import { RoundedBoxGeometry } from "/engine/addons/RoundedBoxGeometry.js";
+import { ExplainerStage } from "../core/runtime/stage.js";
+import { smoothstep } from "../core/runtime/motion.js";
+import { THREE, createPhysicalWorld, PhysicalMaterials, drawMonumentType, drawPhysicalCaption } from "../core/runtime/physical-world.js";
+import { RoundedBoxGeometry } from "../engine/addons/RoundedBoxGeometry.js";
 
 const acts = [
   ["The load test", "Five businesses face the same sales target.", "Each tower stands for a different way to earn the first $1,000."],

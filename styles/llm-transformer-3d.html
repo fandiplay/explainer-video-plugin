@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <title>Inside an LLM — The river broke its…</title>
-<script type="importmap">{"imports":{"three":"/engine/three.module.js"}}</script>
+<script type="importmap">{"imports":{"three":"../engine/three.module.js"}}</script>
 </head>
 <body>
 <script type="module">
 import * as THREE from "three";
-import { RoundedBoxGeometry } from "/engine/addons/RoundedBoxGeometry.js";
-import { ExplainerStage } from "/core/runtime/stage.js";
-import { clamp, createRng, lerp, smoothstep as ramp, stagger } from "/core/runtime/motion.js";
+import { RoundedBoxGeometry } from "../engine/addons/RoundedBoxGeometry.js";
+import { ExplainerStage } from "../core/runtime/stage.js";
+import { clamp, createRng, lerp, smoothstep as ramp, stagger } from "../core/runtime/motion.js";
 
 const chapters = [
   { start: 0, end: 4, title: "Inside an LLM" },

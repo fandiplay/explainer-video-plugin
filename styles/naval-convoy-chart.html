@@ -3,12 +3,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>HI-71 · Naval Convoy Chart</title>
-<script type="importmap">{"imports":{"three":"/engine/three.module.js"}}</script>
+<script type="importmap">{"imports":{"three":"../engine/three.module.js"}}</script>
 <body>
 <script type="module">
 import { Matrix4, Vector3 } from "three";
-import { ExplainerStage } from "/core/runtime/stage.js";
-import { clamp, smoothstep as ease, lerp, TAU, createRng, noise2D as noise } from "/core/runtime/motion.js";
+import { ExplainerStage } from "../core/runtime/stage.js";
+import { clamp, smoothstep as ease, lerp, TAU, createRng, noise2D as noise } from "../core/runtime/motion.js";
 
 const stage = new ExplainerStage({
   id:"naval-convoy-chart", title:"HI-71 in the Luzon Strait", duration:24, fps:30, bg:"#121725",

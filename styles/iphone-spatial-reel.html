@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <title>02 · 3D Smartphone App Showreel — explainer-video</title>
-<script type="importmap">{"imports":{"three":"/engine/three.module.js"}}</script></head>
+<script type="importmap">{"imports":{"three":"../engine/three.module.js"}}</script></head>
 <body>
 <script type="module">
-  import { ExplainerStage } from "/core/runtime/stage.js";
-  import { TAU, clamp, lerp, spring, springStagger, Easing, withAlpha, formatNumber } from "/core/runtime/motion.js";
-  import { resolveScene, drawCutTransition, drawStyledCaptions, drawCinemaAtmosphere } from "/core/runtime/cinema.js";
-  import { drawCard } from "/core/runtime/primitives.js";
-  import { createThreeStage, build3DPhone, THREE } from "/core/runtime/three-helpers.js";
+  import { ExplainerStage } from "../core/runtime/stage.js";
+  import { TAU, clamp, lerp, spring, springStagger, Easing, withAlpha, formatNumber } from "../core/runtime/motion.js";
+  import { resolveScene, drawCutTransition, drawStyledCaptions, drawCinemaAtmosphere } from "../core/runtime/cinema.js";
+  import { drawCard } from "../core/runtime/primitives.js";
+  import { createThreeStage, build3DPhone, THREE } from "../core/runtime/three-helpers.js";
 
   const DURATION = 20;
   const SCENES = [

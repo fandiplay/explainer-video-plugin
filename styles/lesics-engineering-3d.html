@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <title>How does a brushless motor turn a fan?</title>
-<script type="importmap">{"imports":{"three":"/engine/three.module.js"}}</script>
+<script type="importmap">{"imports":{"three":"../engine/three.module.js"}}</script>
 </head>
 <body>
 <script type="module">
 import * as THREE from "three";
-import { ExplainerStage } from "/core/runtime/stage.js";
-import { TAU, lerp, smoothstep, smootherstep } from "/core/runtime/motion.js";
-import { resolveScene } from "/core/runtime/cinema.js";
+import { ExplainerStage } from "../core/runtime/stage.js";
+import { TAU, lerp, smoothstep, smootherstep } from "../core/runtime/motion.js";
+import { resolveScene } from "../core/runtime/cinema.js";
 
 const shots = [
   { start: 0,    end: 4.2,  title: "Outer rotor" },

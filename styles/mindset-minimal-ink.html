@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>The Noise Subtraction Principle</title>
-  <script type="importmap">{"imports":{"three":"/engine/three.module.js"}}</script>
+  <script type="importmap">{"imports":{"three":"../engine/three.module.js"}}</script>
 </head>
 <body>
 <script type="module">
 import { Euler, Vector3 } from "three";
-import { ExplainerStage } from "/core/runtime/stage.js";
-import { TAU, clamp, lerp, smoothstep, spring, createRng, noise2D } from "/core/runtime/motion.js";
-import { resolveScene } from "/core/runtime/cinema.js";
+import { ExplainerStage } from "../core/runtime/stage.js";
+import { TAU, clamp, lerp, smoothstep, spring, createRng, noise2D } from "../core/runtime/motion.js";
+import { resolveScene } from "../core/runtime/cinema.js";
 
 const slate = "#313131", white = "#FFFEFA", red = "#FF625F", grey = "#C2C2BF", shade = "#424241";
 const shadow = "#222223";

@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <title>Inside a Bulldozer: How the Blade Lifts</title>
-<script type="importmap">{"imports":{"three":"/engine/three.module.js"}}</script>
+<script type="importmap">{"imports":{"three":"../engine/three.module.js"}}</script>
 </head>
 <body>
 <script type="module">
 import * as T from "three";
-import { ExplainerStage } from "/core/runtime/stage.js";
-import { createPhysicalWorld } from "/core/runtime/physical-world.js";
-import { smoothstep, smootherstep, lerp, TAU } from "/core/runtime/motion.js";
+import { ExplainerStage } from "../core/runtime/stage.js";
+import { createPhysicalWorld } from "../core/runtime/physical-world.js";
+import { smoothstep, smootherstep, lerp, TAU } from "../core/runtime/motion.js";
 
 const captions = [
   { start: 0.2, end: 3.45, text: "What lifts a bulldozer’s blade?" },

@@ -4,20 +4,20 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>The $400 cabin receipt</title>
-<script type="importmap">{"imports":{"three":"/engine/three.module.js"}}</script></head>
+<script type="importmap">{"imports":{"three":"../engine/three.module.js"}}</script></head>
 <body>
 <script type="module">
-  import { ExplainerStage } from "/core/runtime/stage.js";
+  import { ExplainerStage } from "../core/runtime/stage.js";
   import {
     TAU, clamp, lerp, Easing, createRng, noise2D, withAlpha
-  } from "/core/runtime/motion.js";
+  } from "../core/runtime/motion.js";
   import {
     resolveScene, drawCutTransition, drawStyledCaptions
-  } from "/core/runtime/cinema.js";
+  } from "../core/runtime/cinema.js";
   import {
     computeBeatCamera, drawSpotlightBackdrop, drawBokehDust,
     drawLiquidGlassCard, drawEnergyConduit, drawImpactFlash
-  } from "/core/runtime/cinema-fx.js";
+  } from "../core/runtime/cinema-fx.js";
 
   // cinema-fx expects this easing on runtime versions that omit the sine curve.
   Easing.easeOutSine ??= u => Math.sin(clamp(u) * Math.PI / 2);

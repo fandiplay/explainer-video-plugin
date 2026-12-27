@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <title>Positional Play · Sports Telestrator</title>
-  <script type="importmap">{"imports":{"three":"/engine/three.module.js"}}</script>
+  <script type="importmap">{"imports":{"three":"../engine/three.module.js"}}</script>
 </head>
 <body>
 <script type="module">
 import * as THREE from "three";
-import { ExplainerStage } from "/core/runtime/stage.js";
-import { TAU, clamp, lerp, smoothstep, createRng, noise2D, Easing, withAlpha } from "/core/runtime/motion.js";
-import { resolveScene } from "/core/runtime/cinema.js";
+import { ExplainerStage } from "../core/runtime/stage.js";
+import { TAU, clamp, lerp, smoothstep, createRng, noise2D, Easing, withAlpha } from "../core/runtime/motion.js";
+import { resolveScene } from "../core/runtime/cinema.js";
 
 const shots = [
   { start: 0,    end: 3.2,  title: "POSITIONAL PLAY", line: "Can a winger create a goal without touching the ball?" },

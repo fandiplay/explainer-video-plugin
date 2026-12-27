@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Operation Watchtower: Real-Time Task Force Plot</title>
-<script type="importmap">{"imports":{"three":"/engine/three.module.js"}}</script>
+<script type="importmap">{"imports":{"three":"../engine/three.module.js"}}</script>
 </head>
 <body>
 <script type="module">
 import { CatmullRomCurve3, Vector3 } from "three";
-import { ExplainerStage } from "/core/runtime/stage.js";
-import { TAU, clamp, lerp, smoothstep, createRng, noise2D, withAlpha } from "/core/runtime/motion.js";
-import { resolveScene } from "/core/runtime/cinema.js";
+import { ExplainerStage } from "../core/runtime/stage.js";
+import { TAU, clamp, lerp, smoothstep, createRng, noise2D, withAlpha } from "../core/runtime/motion.js";
+import { resolveScene } from "../core/runtime/cinema.js";
 
 const duration = 24;
 const chapters = [

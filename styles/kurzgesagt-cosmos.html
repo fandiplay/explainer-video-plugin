@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>A Rainbow in a Crystal · Kurzgesagt Bold Vector Cosmos</title>
-  <script type="importmap">{"imports":{"three":"/engine/three.module.js"}}</script>
+  <script type="importmap">{"imports":{"three":"../engine/three.module.js"}}</script>
 </head>
 <body>
 <script type="module">
   import { Vector2 } from "three";
-  import { ExplainerStage } from "/core/runtime/stage.js";
-  import { resolveScene } from "/core/runtime/cinema.js";
-  import { TAU, lerp, clamp, smoothstep, Easing, lerpColor, createRng, withAlpha, spring } from "/core/runtime/motion.js";
+  import { ExplainerStage } from "../core/runtime/stage.js";
+  import { resolveScene } from "../core/runtime/cinema.js";
+  import { TAU, lerp, clamp, smoothstep, Easing, lerpColor, createRng, withAlpha, spring } from "../core/runtime/motion.js";
 
   const chapters = [
     [0, 4.5, "The find", "Can a single crystal make a rainbow?"],

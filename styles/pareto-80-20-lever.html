@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>The 80/20 Rule · Do More by Doing Less</title>
-  <script type="importmap">{"imports":{"three":"/engine/three.module.js"}}</script>
+  <script type="importmap">{"imports":{"three":"../engine/three.module.js"}}</script>
 </head>
 <body>
 <script type="module">
 import * as THREE from "three";
-import { ExplainerStage } from "/core/runtime/stage.js";
-import { TAU, clamp, lerp, smootherstep, spring, createRng } from "/core/runtime/motion.js";
+import { ExplainerStage } from "../core/runtime/stage.js";
+import { TAU, clamp, lerp, smootherstep, spring, createRng } from "../core/runtime/motion.js";
 
 const hits = [8.8, 9.4, 10, 10.6];
 const stage = new ExplainerStage({

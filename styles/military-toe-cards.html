@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Why add a third truck? · Military TO&amp;E Cards</title>
-  <script type="importmap">{"imports":{"three":"/engine/three.module.js"}}</script>
+  <script type="importmap">{"imports":{"three":"../engine/three.module.js"}}</script>
 </head>
 <body>
 <script type="module">
 import { OrthographicCamera, Matrix4, Vector3, Euler } from "three";
-import { ExplainerStage } from "/core/runtime/stage.js";
-import { clamp, lerp, smoothstep, spring, createRng, TAU } from "/core/runtime/motion.js";
+import { ExplainerStage } from "../core/runtime/stage.js";
+import { clamp, lerp, smoothstep, spring, createRng, TAU } from "../core/runtime/motion.js";
 
 const chapter = [
   { start: 0, end: 5, title: "The third truck" },

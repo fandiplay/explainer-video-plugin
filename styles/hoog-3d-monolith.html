@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Road That Rises</title>
-<script type="importmap">{"imports":{"three":"/engine/three.module.js"}}</script>
+<script type="importmap">{"imports":{"three":"../engine/three.module.js"}}</script>
 </head>
 <body>
 <script type="module">
 import * as THREE from "three";
-import { RoundedBoxGeometry } from "/engine/addons/RoundedBoxGeometry.js";
-import { ExplainerStage } from "/core/runtime/stage.js";
-import { createPhysicalWorld, getProceduralGrainTexture } from "/core/runtime/physical-world.js";
-import { createRng, lerp, smoothstep, smootherstep, TAU } from "/core/runtime/motion.js";
+import { RoundedBoxGeometry } from "../engine/addons/RoundedBoxGeometry.js";
+import { ExplainerStage } from "../core/runtime/stage.js";
+import { createPhysicalWorld, getProceduralGrainTexture } from "../core/runtime/physical-world.js";
+import { createRng, lerp, smoothstep, smootherstep, TAU } from "../core/runtime/motion.js";
 
 const cuts = [0, 4.5, 9, 14, 19, 24];
 const titles = ["Low bridge", "Lift cables", "Counterweight", "Clear passage", "Road reopens"];

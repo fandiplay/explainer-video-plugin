@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>1900 to 2026: How One Rail Grid Rewired a Megacity</title>
-  <script type="importmap">{"imports":{"three":"/engine/three.module.js"}}</script>
+  <script type="importmap">{"imports":{"three":"../engine/three.module.js"}}</script>
 </head>
 <body>
 <script type="module">
 import { CatmullRomCurve3, Vector3 } from "three";
-import { ExplainerStage } from "/core/runtime/stage.js";
-import { TAU, clamp, lerp, smoothstep, createRng, noise2D, Easing } from "/core/runtime/motion.js";
+import { ExplainerStage } from "../core/runtime/stage.js";
+import { TAU, clamp, lerp, smoothstep, createRng, noise2D, Easing } from "../core/runtime/motion.js";
 
 const DURATION = 24, FINISH = 22.6, KM_PER_UNIT = 0.027;
 const FONT = '"DIN Alternate", "Arial Narrow", Arial, sans-serif';

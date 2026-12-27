@@ -7,7 +7,7 @@
   </head>
   <body>
     <script type="module">
-      import { ExplainerStage } from "/core/runtime/stage.js";
+      import { ExplainerStage } from "../core/runtime/stage.js";
       import {
         Easing,
         TAU,
@@ -16,8 +16,8 @@
         withAlpha,
         createRng,
         noise2D,
-      } from "/core/runtime/motion.js";
-      import { resolveScene, drawCutTransition, drawStyledCaptions } from "/core/runtime/cinema.js";
+      } from "../core/runtime/motion.js";
+      import { resolveScene, drawCutTransition, drawStyledCaptions } from "../core/runtime/cinema.js";
       import {
         computeBeatCamera,
         drawSpotlightBackdrop,
@@ -25,8 +25,8 @@
         drawLiquidGlassCard,
         drawEnergyConduit,
         drawImpactFlash,
-      } from "/core/runtime/cinema-fx.js";
-      import { drawRadialGlow } from "/core/runtime/primitives.js";
+      } from "../core/runtime/cinema-fx.js";
+      import { drawRadialGlow } from "../core/runtime/primitives.js";
 
       const DURATION = 20;
       const [GROUND, PRIMARY, SECONDARY, ACCENT, INK] = [

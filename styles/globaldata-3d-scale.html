@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <title>How Big Is Our Moon? · Dark Studio 3D Scale Arena</title>
-<script type="importmap">{"imports":{"three":"/engine/three.module.js"}}</script>
+<script type="importmap">{"imports":{"three":"../engine/three.module.js"}}</script>
 </head>
 <body>
 <script type="module">
 import * as THREE from "three";
-import { ExplainerStage } from "/core/runtime/stage.js";
-import { clamp, lerp, smoothstep, createRng, TAU } from "/core/runtime/motion.js";
+import { ExplainerStage } from "../core/runtime/stage.js";
+import { clamp, lerp, smoothstep, createRng, TAU } from "../core/runtime/motion.js";
 
 // One world unit = 1,000 km. Each cut brings the last subject back at the
 // next scale. Marks are [x, depth, label offset in radii], measured on set

@@ -6,13 +6,13 @@
   <title>Where the prompt goes</title>
 </head>
 <body>
-<script type="importmap">{"imports":{"three":"/engine/three.module.js"}}</script>
+<script type="importmap">{"imports":{"three":"../engine/three.module.js"}}</script>
 <script type="module">
-import { ExplainerStage } from "/core/runtime/stage.js";
-import { smoothstep } from "/core/runtime/motion.js";
-import { THREE, createPhysicalWorld, PhysicalMaterials, drawMonumentType, drawPhysicalCaption } from "/core/runtime/physical-world.js";
-import { RoundedBoxGeometry } from "/engine/addons/RoundedBoxGeometry.js";
-import { MarchingCubes } from "/engine/addons/MarchingCubes.js";
+import { ExplainerStage } from "../core/runtime/stage.js";
+import { smoothstep } from "../core/runtime/motion.js";
+import { THREE, createPhysicalWorld, PhysicalMaterials, drawMonumentType, drawPhysicalCaption } from "../core/runtime/physical-world.js";
+import { RoundedBoxGeometry } from "../engine/addons/RoundedBoxGeometry.js";
+import { MarchingCubes } from "../engine/addons/MarchingCubes.js";
 
 const acts = [
   ["Two routes", "A prompt can travel or stay on the desk.", "The silver cube runs the model beside you."],

@@ -3,15 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <title>04 · Three.js Commit City & Repo Launch — explainer-video</title>
-<script type="importmap">{"imports":{"three":"/engine/three.module.js"}}</script></head>
+<script type="importmap">{"imports":{"three":"../engine/three.module.js"}}</script></head>
 <body>
 <script type="module">
-  import { ExplainerStage } from "/core/runtime/stage.js";
-  import { TAU, clamp, lerp, spring, Easing, createRng, withAlpha, formatNumber } from "/core/runtime/motion.js";
-  import { resolveScene, drawCutTransition, drawStyledCaptions, drawCinemaAtmosphere } from "/core/runtime/cinema.js";
-  import { drawCard, drawWindowChrome } from "/core/runtime/primitives.js";
-  import { createThreeStage, THREE } from "/core/runtime/three-helpers.js";
-  import { bindRepoPayload } from "/core/runtime/repo-payload.js";
+  import { ExplainerStage } from "../core/runtime/stage.js";
+  import { TAU, clamp, lerp, spring, Easing, createRng, withAlpha, formatNumber } from "../core/runtime/motion.js";
+  import { resolveScene, drawCutTransition, drawStyledCaptions, drawCinemaAtmosphere } from "../core/runtime/cinema.js";
+  import { drawCard, drawWindowChrome } from "../core/runtime/primitives.js";
+  import { createThreeStage, THREE } from "../core/runtime/three-helpers.js";
+  import { bindRepoPayload } from "../core/runtime/repo-payload.js";
 
   const DURATION = 20;
   const SCENES = [

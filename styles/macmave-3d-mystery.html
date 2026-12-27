@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>The Second Light</title>
-<script type="importmap">{"imports":{"three":"/engine/three.module.js"}}</script>
+<script type="importmap">{"imports":{"three":"../engine/three.module.js"}}</script>
 </head>
 <body>
 <script type="module">
 import * as T from "three";
-import { ExplainerStage } from "/core/runtime/stage.js";
-import { createRng, noise2D, lerp, smoothstep as ramp, TAU } from "/core/runtime/motion.js";
+import { ExplainerStage } from "../core/runtime/stage.js";
+import { createRng, noise2D, lerp, smoothstep as ramp, TAU } from "../core/runtime/motion.js";
 
 const cuts = [0, 5, 9.5, 14, 19, 24];
 const stage = new ExplainerStage({

@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Hawaii’s Logistics Problem</title>
-  <script type="importmap">{"imports":{"three":"/engine/three.module.js"}}</script>
+  <script type="importmap">{"imports":{"three":"../engine/three.module.js"}}</script>
 </head>
 <body>
 <script type="module">
 import * as THREE from "three";
-import { ExplainerStage } from "/core/runtime/stage.js";
-import { createPhysicalWorld } from "/core/runtime/physical-world.js";
-import { TAU, clamp, lerp, smoothstep, noise2D, createRng } from "/core/runtime/motion.js";
+import { ExplainerStage } from "../core/runtime/stage.js";
+import { createPhysicalWorld } from "../core/runtime/physical-world.js";
+import { TAU, clamp, lerp, smoothstep, noise2D, createRng } from "../core/runtime/motion.js";
 
 const stage = new ExplainerStage({
   id: "spotlight-map-flyover", title: "Hawaii’s Logistics Problem", duration: 24, fps: 30,

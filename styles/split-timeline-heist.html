@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Ten Seconds Before the Landing</title>
-<script type="importmap">{"imports":{"three":"/engine/three.module.js"}}</script>
+<script type="importmap">{"imports":{"three":"../engine/three.module.js"}}</script>
 </head>
 <body>
 <script type="module">
 import * as THREE from "three";
-import { ExplainerStage } from "/core/runtime/stage.js";
-import { clamp, lerp, smoothstep, TAU, createRng, Easing } from "/core/runtime/motion.js";
-import { resolveScene, drawCutTransition } from "/core/runtime/cinema.js";
+import { ExplainerStage } from "../core/runtime/stage.js";
+import { clamp, lerp, smoothstep, TAU, createRng, Easing } from "../core/runtime/motion.js";
+import { resolveScene, drawCutTransition } from "../core/runtime/cinema.js";
 
 const cuts = [0, 4, 7.6, 12.8, 14.5, 19, 24];
 const chapters = ["The drop", "Ten seconds earlier", "Two views", "Contact", "The passenger", "Gone"]

@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Inside the $3.42 Billion Midnight Ledger Trail</title>
-  <script type="importmap">{"imports":{"three":"/engine/three.module.js"}}</script>
+  <script type="importmap">{"imports":{"three":"../engine/three.module.js"}}</script>
 </head>
 <body>
 <script type="module">
 import * as THREE from "three";
-import { ExplainerStage } from "/core/runtime/stage.js";
-import { createPhysicalWorld, PhysicalMaterials } from "/core/runtime/physical-world.js";
-import { TAU, clamp, lerp, smoothstep, smootherstep, createRng, noise2D, formatNumber } from "/core/runtime/motion.js";
+import { ExplainerStage } from "../core/runtime/stage.js";
+import { createPhysicalWorld, PhysicalMaterials } from "../core/runtime/physical-world.js";
+import { TAU, clamp, lerp, smoothstep, smootherstep, createRng, noise2D, formatNumber } from "../core/runtime/motion.js";
 
 const total = 3420000000;
 const amount = "$" + formatNumber(total);

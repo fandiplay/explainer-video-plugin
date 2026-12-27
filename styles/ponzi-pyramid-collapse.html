@@ -4,15 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Who Paid the First Investor?</title>
-  <script type="importmap">{"imports":{"three":"/engine/three.module.js"}}</script>
+  <script type="importmap">{"imports":{"three":"../engine/three.module.js"}}</script>
 </head>
 <body>
 <script type="module">
 import * as THREE from "three";
-import { ExplainerStage } from "/core/runtime/stage.js";
-import { createPhysicalWorld, PhysicalMaterials } from "/core/runtime/physical-world.js";
-import { TAU, clamp, lerp, smoothstep, spring, createRng, Easing } from "/core/runtime/motion.js";
-import { resolveScene } from "/core/runtime/cinema.js";
+import { ExplainerStage } from "../core/runtime/stage.js";
+import { createPhysicalWorld, PhysicalMaterials } from "../core/runtime/physical-world.js";
+import { TAU, clamp, lerp, smoothstep, spring, createRng, Easing } from "../core/runtime/motion.js";
+import { resolveScene } from "../core/runtime/cinema.js";
 
 const shots = [
   ["Ponzi", " in a Nutshell", "Double your money? Who pays for that?"],

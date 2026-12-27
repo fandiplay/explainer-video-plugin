@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>How Do People Die? A Simulated Race, 1000–2026</title>
-  <script type="importmap">{"imports":{"three":"/engine/three.module.js"}}</script>
+  <script type="importmap">{"imports":{"three":"../engine/three.module.js"}}</script>
 </head>
 <body>
 <script type="module">
   import { Matrix4, OrthographicCamera, Vector3 } from "three";
-  import { ExplainerStage } from "/core/runtime/stage.js";
-  import { TAU, clamp, lerp, smoothstep, withAlpha, lerpColor } from "/core/runtime/motion.js";
+  import { ExplainerStage } from "../core/runtime/stage.js";
+  import { TAU, clamp, lerp, smoothstep, withAlpha, lerpColor } from "../core/runtime/motion.js";
 
   const ink = "#131D32", white = "#FFFFFF", gold = "#FFB734";
   const causes = [

@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <title>Can the Kestrel’s Q-Drive Double Its Thrust?</title>
-<script type="importmap">{"imports":{"three":"/engine/three.module.js"}}</script>
+<script type="importmap">{"imports":{"three":"../engine/three.module.js"}}</script>
 </head>
 <body>
 <script type="module">
 import * as T from 'three';
-import { ExplainerStage } from '/core/runtime/stage.js';
-import { TAU, clamp, lerp, createRng, noise2D, smoothstep as ease } from '/core/runtime/motion.js';
+import { ExplainerStage } from '../core/runtime/stage.js';
+import { TAU, clamp, lerp, createRng, noise2D, smoothstep as ease } from '../core/runtime/motion.js';
 
 const ink = '#0A0B0D', gold = '#FFCC00', white = '#F4F6F8', ice = '#71E8FF';
 const captions = [

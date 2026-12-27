@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>How Gate Voltage Controls Current in an N-Channel MOSFET</title>
-  <script type="importmap">{"imports":{"three":"/engine/three.module.js"}}</script>
+  <script type="importmap">{"imports":{"three":"../engine/three.module.js"}}</script>
 </head>
 <body>
 <script type="module">
 import * as THREE from "three";
-import { RoundedBoxGeometry } from "/engine/addons/RoundedBoxGeometry.js";
-import { ExplainerStage } from "/core/runtime/stage.js";
-import { clamp, lerp, smoothstep, TAU } from "/core/runtime/motion.js";
+import { RoundedBoxGeometry } from "../engine/addons/RoundedBoxGeometry.js";
+import { ExplainerStage } from "../core/runtime/stage.js";
+import { clamp, lerp, smoothstep, TAU } from "../core/runtime/motion.js";
 
 // Keep line breaks semantic and derive the stage transcript from the same copy.
 const captions = [
