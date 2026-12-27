@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <title>Inside a Processor · Branch Hardware 3D</title>
-<script type="importmap">{"imports":{"three":"/engine/three.module.js"}}</script>
+<script type="importmap">{"imports":{"three":"../engine/three.module.js"}}</script>
 </head>
 <body>
 <script type="module">
 import * as T from 'three';
-import { ExplainerStage } from '/core/runtime/stage.js';
-import { createPhysicalWorld, PhysicalMaterials } from '/core/runtime/physical-world.js';
-import { TAU, clamp, lerp, createRng, noise2D, smoothstep as ease } from '/core/runtime/motion.js';
+import { ExplainerStage } from '../core/runtime/stage.js';
+import { createPhysicalWorld, PhysicalMaterials } from '../core/runtime/physical-world.js';
+import { TAU, clamp, lerp, createRng, noise2D, smoothstep as ease } from '../core/runtime/motion.js';
 
 const st = new ExplainerStage({
   id: 'branch-hardware-3d', title: 'Inside a Processor', duration: 24, fps: 30,

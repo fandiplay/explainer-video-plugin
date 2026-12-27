@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Glancing Blow · 3D Vehicle Trajectory &amp; Impact Physics</title>
-<script type="importmap">{"imports":{"three":"/engine/three.module.js"}}</script>
+<script type="importmap">{"imports":{"three":"../engine/three.module.js"}}</script>
 </head>
 <body>
 <script type="module">
 import * as T from "three";
-import { ExplainerStage } from "/core/runtime/stage.js";
-import { clamp, lerp, smoothstep as smooth, createRng, TAU } from "/core/runtime/motion.js";
+import { ExplainerStage } from "../core/runtime/stage.js";
+import { clamp, lerp, smoothstep as smooth, createRng, TAU } from "../core/runtime/motion.js";
 
 const st = new ExplainerStage({
   id: "crash-physics-3d", title: "Glancing Blow", duration: 24, fps: 30,

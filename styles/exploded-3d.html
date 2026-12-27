@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Inside an AI Superchip &amp; Liquid-Cooled Compute Node</title>
-  <script type="importmap">{"imports":{"three":"/engine/three.module.js"}}</script>
+  <script type="importmap">{"imports":{"three":"../engine/three.module.js"}}</script>
 </head>
 <body>
 <script type="module">
 import * as THREE from "three";
-import { ExplainerStage } from "/core/runtime/stage.js";
-import { createPhysicalWorld, getProceduralGrainTexture } from "/core/runtime/physical-world.js";
-import { TAU, lerp, smoothstep, smootherstep, createRng } from "/core/runtime/motion.js";
+import { ExplainerStage } from "../core/runtime/stage.js";
+import { createPhysicalWorld, getProceduralGrainTexture } from "../core/runtime/physical-world.js";
+import { TAU, lerp, smoothstep, smootherstep, createRng } from "../core/runtime/motion.js";
 
 const captions = [
   [0.18, 3.62, "Why does a liquid-cooled node", "need fans?"],

@@ -4,7 +4,7 @@
  * Isometric Miniature Builders, and 3D-to-2D Screen Projection for ExplainerStage.
  */
 
-import * as THREE from "/engine/three.module.js";
+import * as THREE from "../../engine/three.module.js";
 
 export { THREE };
 

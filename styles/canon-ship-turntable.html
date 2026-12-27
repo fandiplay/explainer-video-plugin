@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Why Does the Magpie Have Such Long Legs?</title>
-<script type="importmap">{"imports":{"three":"/engine/three.module.js"}}</script>
+<script type="importmap">{"imports":{"three":"../engine/three.module.js"}}</script>
 </head>
 <body>
 <script type="module">
 import * as T from "three";
-import { ExplainerStage } from "/core/runtime/stage.js";
-import { createPhysicalWorld } from "/core/runtime/physical-world.js";
-import { TAU, clamp, lerp, smoothstep as ease, noise2D, createRng } from "/core/runtime/motion.js";
+import { ExplainerStage } from "../core/runtime/stage.js";
+import { createPhysicalWorld } from "../core/runtime/physical-world.js";
+import { TAU, clamp, lerp, smoothstep as ease, noise2D, createRng } from "../core/runtime/motion.js";
 
 const chapters = [
   { start: 0, end: 5.6, title: "Why the long legs?" },

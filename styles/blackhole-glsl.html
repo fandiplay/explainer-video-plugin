@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <title>What would you see falling toward a black hole?</title>
-  <script type="importmap">{"imports":{"three":"/engine/three.module.js"}}</script>
+  <script type="importmap">{"imports":{"three":"../engine/three.module.js"}}</script>
 </head>
 <body>
 <script type="module">
 import * as THREE from "three";
-import { ExplainerStage } from "/core/runtime/stage.js";
-import { TAU, lerp, smoothstep } from "/core/runtime/motion.js";
+import { ExplainerStage } from "../core/runtime/stage.js";
+import { TAU, lerp, smoothstep } from "../core/runtime/motion.js";
 
 const shots = [
   { start: 0,  title: "Free fall" },

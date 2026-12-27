@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Inside a Cell • The ATP Motor</title>
-<script type="importmap">{"imports":{"three":"/engine/three.module.js"}}</script>
+<script type="importmap">{"imports":{"three":"../engine/three.module.js"}}</script>
 </head>
 <body>
 <script type="module">
 import * as T from 'three';
-import { MarchingCubes } from '/engine/addons/MarchingCubes.js';
-import { ExplainerStage } from '/core/runtime/stage.js';
-import { TAU, clamp, lerp, smoothstep, createRng, noise2D } from '/core/runtime/motion.js';
+import { MarchingCubes } from '../engine/addons/MarchingCubes.js';
+import { ExplainerStage } from '../core/runtime/stage.js';
+import { TAU, clamp, lerp, smoothstep, createRng, noise2D } from '../core/runtime/motion.js';
 
 const st = new ExplainerStage({
   id:'cellular-bio-3d', title:'Inside a Cell • The ATP Motor', duration:24, fps:30,

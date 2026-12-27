@@ -6,12 +6,12 @@
   <title>The price of a million tokens</title>
 </head>
 <body>
-<script type="importmap">{"imports":{"three":"/engine/three.module.js"}}</script>
+<script type="importmap">{"imports":{"three":"../engine/three.module.js"}}</script>
 <script type="module">
-import { ExplainerStage } from "/core/runtime/stage.js";
-import { smoothstep } from "/core/runtime/motion.js";
-import { THREE, createPhysicalWorld, PhysicalMaterials, drawMonumentType, drawPhysicalCaption } from "/core/runtime/physical-world.js";
-import { RoundedBoxGeometry } from "/engine/addons/RoundedBoxGeometry.js";
+import { ExplainerStage } from "../core/runtime/stage.js";
+import { smoothstep } from "../core/runtime/motion.js";
+import { THREE, createPhysicalWorld, PhysicalMaterials, drawMonumentType, drawPhysicalCaption } from "../core/runtime/physical-world.js";
+import { RoundedBoxGeometry } from "../engine/addons/RoundedBoxGeometry.js";
 
 const acts = [
   ["Token rates", "Price per million tokens.", "Both prices buy the same number of tokens."],

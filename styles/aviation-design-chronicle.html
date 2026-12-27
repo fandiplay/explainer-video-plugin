@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Aurora • Over the North Pole</title>
-<script type="importmap">{"imports":{"three":"/engine/three.module.js"}}</script>
+<script type="importmap">{"imports":{"three":"../engine/three.module.js"}}</script>
 </head>
 <body>
 <script type="module">
 import * as T from "three";
-import { RoundedBoxGeometry } from "/engine/addons/RoundedBoxGeometry.js";
-import { mergeGeometries } from "/engine/addons/BufferGeometryUtils.js";
-import { ExplainerStage } from "/core/runtime/stage.js";
-import { TAU, createRng, clamp, noise2D, smoothstep, lerp } from "/core/runtime/motion.js";
+import { RoundedBoxGeometry } from "../engine/addons/RoundedBoxGeometry.js";
+import { mergeGeometries } from "../engine/addons/BufferGeometryUtils.js";
+import { ExplainerStage } from "../core/runtime/stage.js";
+import { TAU, createRng, clamp, noise2D, smoothstep, lerp } from "../core/runtime/motion.js";
 
 const script = [
   [0, 5, "Over the North Pole", "Imagine an airliner built to fly straight over the North Pole."],

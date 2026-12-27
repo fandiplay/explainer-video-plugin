@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>The Last Click</title>
-  <script type="importmap">{"imports":{"three":"/engine/three.module.js"}}</script>
+  <script type="importmap">{"imports":{"three":"../engine/three.module.js"}}</script>
 </head>
 <body>
 <script type="module">
-import { ExplainerStage } from "/core/runtime/stage.js";
-import { THREE, createPhysicalWorld, PhysicalMaterials, drawMonumentType, drawPhysicalCaption } from "/core/runtime/physical-world.js";
-import { lerp, smoothstep } from "/core/runtime/motion.js";
-import { RoundedBoxGeometry } from "/engine/addons/RoundedBoxGeometry.js";
+import { ExplainerStage } from "../core/runtime/stage.js";
+import { THREE, createPhysicalWorld, PhysicalMaterials, drawMonumentType, drawPhysicalCaption } from "../core/runtime/physical-world.js";
+import { lerp, smoothstep } from "../core/runtime/motion.js";
+import { RoundedBoxGeometry } from "../engine/addons/RoundedBoxGeometry.js";
 
 const acts = [
   ["The last click", "A checkout study", "Every control competes for the same glance."],

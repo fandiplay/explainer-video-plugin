@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Battle of the Drava</title>
-<script type="importmap">{"imports":{"three":"/engine/three.module.js"}}</script>
+<script type="importmap">{"imports":{"three":"../engine/three.module.js"}}</script>
 </head>
 <body>
 <script type="module">
 import { CatmullRomCurve3, Vector3 } from "three";
-import { ExplainerStage } from "/core/runtime/stage.js";
-import { clamp, createRng, lerp, noise2D, smoothstep as ease, TAU } from "/core/runtime/motion.js";
-import { resolveScene } from "/core/runtime/cinema.js";
+import { ExplainerStage } from "../core/runtime/stage.js";
+import { clamp, createRng, lerp, noise2D, smoothstep as ease, TAU } from "../core/runtime/motion.js";
+import { resolveScene } from "../core/runtime/cinema.js";
 
 const shots = [
   // Camera endpoints in atlas coordinates. Each cut has a separate tall composition.

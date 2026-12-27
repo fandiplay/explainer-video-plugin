@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Flight 721 • After the last return</title>
-  <script type="importmap">{"imports":{"three":"/engine/three.module.js"}}</script>
+  <script type="importmap">{"imports":{"three":"../engine/three.module.js"}}</script>
 </head>
 <body>
 <script type="module">
 import * as THREE from "three";
-import { RoundedBoxGeometry } from "/engine/addons/RoundedBoxGeometry.js";
-import { ExplainerStage } from "/core/runtime/stage.js";
-import { TAU, clamp, lerp, smoothstep, noise2D, createRng, formatNumber } from "/core/runtime/motion.js";
+import { RoundedBoxGeometry } from "../engine/addons/RoundedBoxGeometry.js";
+import { ExplainerStage } from "../core/runtime/stage.js";
+import { TAU, clamp, lerp, smoothstep, noise2D, createRng, formatNumber } from "../core/runtime/motion.js";
 
 // Flight 721 and its radio calls are fictional. Film seconds and recorder seconds differ.
 const LOSS = 8, END = 20, LAST = -36;

@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Who Gets the Hat? · CGP Grey Monochrome Stick Logic</title>
-  <script type="importmap">{"imports":{"three":"/engine/three.module.js"}}</script>
+  <script type="importmap">{"imports":{"three":"../engine/three.module.js"}}</script>
 </head>
 <body>
 <script type="module">
-import { ExplainerStage } from "/core/runtime/stage.js";
-import { clamp, lerp, createRng, smoothstep, Easing, TAU } from "/core/runtime/motion.js";
-import { resolveScene } from "/core/runtime/cinema.js";
+import { ExplainerStage } from "../core/runtime/stage.js";
+import { clamp, lerp, createRng, smoothstep, Easing, TAU } from "../core/runtime/motion.js";
+import { resolveScene } from "../core/runtime/cinema.js";
 
 const scenes = [
   { start: 0,    end: 4.5,  title: "The vacancy", draw: vacancy },

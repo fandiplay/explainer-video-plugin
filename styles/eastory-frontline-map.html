@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Eastern Front · June–July 1944</title>
-<script type="importmap">{"imports":{"three":"/engine/three.module.js"}}</script>
+<script type="importmap">{"imports":{"three":"../engine/three.module.js"}}</script>
 </head>
 <body>
 <script type="module">
-import { ExplainerStage } from "/core/runtime/stage.js";
-import { clamp, createRng, lerp, noise2D, smoothstep, TAU } from "/core/runtime/motion.js";
+import { ExplainerStage } from "../core/runtime/stage.js";
+import { clamp, createRng, lerp, noise2D, smoothstep, TAU } from "../core/runtime/motion.js";
 import { OrthographicCamera, Vector3 } from "three";
 
 const stage = new ExplainerStage({

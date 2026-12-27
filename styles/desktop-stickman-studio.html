@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Cursor Rebellion: Animation vs Code</title>
-  <script type="importmap">{"imports":{"three":"/engine/three.module.js"}}</script>
+  <script type="importmap">{"imports":{"three":"../engine/three.module.js"}}</script>
 </head>
 <body>
 <script type="module">
 import { Color, Vector2, Vector3, Euler, PerspectiveCamera } from "three";
-import { ExplainerStage } from "/core/runtime/stage.js";
-import { TAU, clamp, lerp, smoothstep, Easing, createRng, withAlpha } from "/core/runtime/motion.js";
+import { ExplainerStage } from "../core/runtime/stage.js";
+import { TAU, clamp, lerp, smoothstep, Easing, createRng, withAlpha } from "../core/runtime/motion.js";
 
 const events = [
   [.34,"click",.65], [1.15,"data_tick",.52], [1.72,"click",.67], [2.04,"riser",.39],

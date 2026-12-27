@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <title>The Night Is Yours</title>
-<script type="importmap">{"imports":{"three":"/engine/three.module.js"}}</script>
+<script type="importmap">{"imports":{"three":"../engine/three.module.js"}}</script>
 </head>
 <body>
 <script type="module">
 import { Vector2, CubicBezierCurve, QuadraticBezierCurve, LineCurve } from "three";
-import { ExplainerStage } from "/core/runtime/stage.js";
-import { TAU, clamp, lerp, smoothstep as ease, createRng, withAlpha } from "/core/runtime/motion.js";
+import { ExplainerStage } from "../core/runtime/stage.js";
+import { TAU, clamp, lerp, smoothstep as ease, createRng, withAlpha } from "../core/runtime/motion.js";
 
 const black = "#040404", wall = "#0C0C0C", edge = "#646470", duvet = "#2B2C3E";
 const ivory = "#DFDECD", paper = "#EEE9D5", red = "#CF2D32", light = "#F4F2EC";

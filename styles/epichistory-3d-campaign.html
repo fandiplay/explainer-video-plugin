@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <title>The Narrow Sea · Epic History Atmospheric 3D Campaign</title>
-<script type="importmap">{"imports":{"three":"/engine/three.module.js"}}</script>
+<script type="importmap">{"imports":{"three":"../engine/three.module.js"}}</script>
 </head>
 <body>
 <script type="module">
 import * as THREE from 'three';
-import { ExplainerStage } from '/core/runtime/stage.js';
-import { clamp, lerp, smoothstep as ease, createRng, TAU } from '/core/runtime/motion.js';
+import { ExplainerStage } from '../core/runtime/stage.js';
+import { clamp, lerp, smoothstep as ease, createRng, TAU } from '../core/runtime/motion.js';
 
 const cuts = [0,4.2,8.6,14.2,19,24];
 const st = new ExplainerStage({

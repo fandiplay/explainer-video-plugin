@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>The Map of Physics · Domain Knowledge Poster</title>
-  <script type="importmap">{"imports":{"three":"/engine/three.module.js"}}</script>
+  <script type="importmap">{"imports":{"three":"../engine/three.module.js"}}</script>
 </head>
 <body>
 <script type="module">
 import { Euler, Vector3 } from "three";
-import { ExplainerStage } from "/core/runtime/stage.js";
-import { TAU, lerp, smoothstep, smootherstep, createRng } from "/core/runtime/motion.js";
+import { ExplainerStage } from "../core/runtime/stage.js";
+import { TAU, lerp, smoothstep, smootherstep, createRng } from "../core/runtime/motion.js";
 
 const stage = new ExplainerStage({
   id: "domain-knowledge-poster", title: "The Map of Physics", duration: 24, fps: 30,

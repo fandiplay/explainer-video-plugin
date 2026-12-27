@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How Compound Decisions Wire a Habit Loop</title>
-<script type="importmap">{"imports":{"three":"/engine/three.module.js"}}</script>
+<script type="importmap">{"imports":{"three":"../engine/three.module.js"}}</script>
 </head>
 <body>
 <script type="module">
 import { Vector2, CubicBezierCurve, CurvePath } from "three";
-import { ExplainerStage } from "/core/runtime/stage.js";
-import { resolveScene } from "/core/runtime/cinema.js";
-import { TAU, clamp, lerp, smoothstep, spring, Easing, withAlpha, createRng, noise2D } from "/core/runtime/motion.js";
+import { ExplainerStage } from "../core/runtime/stage.js";
+import { resolveScene } from "../core/runtime/cinema.js";
+import { TAU, clamp, lerp, smoothstep, spring, Easing, withAlpha, createRng, noise2D } from "../core/runtime/motion.js";
 
 const scenes = [
   [0, 3.6, "DAY ONE", "Getting started takes a push."],

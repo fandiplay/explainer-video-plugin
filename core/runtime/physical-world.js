@@ -10,7 +10,7 @@
  * - Enforces strict editorial typography restraint (monumental type or quiet borderless guide).
  */
 
-import * as THREE from "/engine/three.module.js";
+import * as THREE from "../../engine/three.module.js";
 import { clamp, lerp, createRng, noise2D, Easing } from "./motion.js";
 
 export { THREE };

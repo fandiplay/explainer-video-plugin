@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <title>How a Cesarean Birth Works</title>
-  <script type="importmap">{"imports":{"three":"/engine/three.module.js"}}</script>
+  <script type="importmap">{"imports":{"three":"../engine/three.module.js"}}</script>
 </head>
 <body>
 <script type="module">
 import * as THREE from "three";
-import { RoundedBoxGeometry } from "/engine/addons/RoundedBoxGeometry.js";
-import { ExplainerStage } from "/core/runtime/stage.js";
-import { TAU, lerp, clamp, smoothstep, noise2D, createRng } from "/core/runtime/motion.js";
+import { RoundedBoxGeometry } from "../engine/addons/RoundedBoxGeometry.js";
+import { ExplainerStage } from "../core/runtime/stage.js";
+import { TAU, lerp, clamp, smoothstep, noise2D, createRng } from "../core/runtime/motion.js";
 
 const chapters = [
   { start: 0, end: 5, title: "The incision" },

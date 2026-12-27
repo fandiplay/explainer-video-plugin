@@ -23,7 +23,7 @@ Suara selalu VO dari pengguna (TTS eksternal mereka). Jangan membuat suara sendi
    (offline, stdlib + ffmpeg). Batas `estimated` wajib dilaporkan sebagai
    estimasi. VO senyap ditolak — minta file ulang.
 4. Pilih style dari `styles/INDEX.md` (132 style, file-nya `styles/<nama>.html`), baca `styles/<style>.html` (demo itu sekaligus referensi style-nya). Salin demo itu jadi `scene.html` di
-   root skill, lalu adaptasi: durasi = durasi VO + ekor 1 detik, caption
+   root skill dan ubah path `../core/`/`../engine/` jadi `core/`/`engine/`, lalu adaptasi: durasi = durasi VO + ekor 1 detik, caption
    persis baris narasi dengan timing dari timing.json, satu baris = satu beat
    visual. Visual deterministik dari t (seekTo), tanpa Math.random/Date.now.
 5. Preview dulu:

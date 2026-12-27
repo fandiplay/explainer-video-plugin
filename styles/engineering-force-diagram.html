@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <title>Understanding Bernoulli’s Equation</title>
-<script type="importmap">{"imports":{"three":"/engine/three.module.js"}}</script>
+<script type="importmap">{"imports":{"three":"../engine/three.module.js"}}</script>
 </head>
 <body>
 <script type="module">
 import { OrthographicCamera, Vector3 } from "three";
-import { ExplainerStage } from "/core/runtime/stage.js";
-import { TAU, createRng, lerp, noise2D, smoothstep, smootherstep } from "/core/runtime/motion.js";
+import { ExplainerStage } from "../core/runtime/stage.js";
+import { TAU, createRng, lerp, noise2D, smoothstep, smootherstep } from "../core/runtime/motion.js";
 
 const captions = [
   {start: 0.35, end: 3.65, text: "What happens to pressure along this streamline?"},

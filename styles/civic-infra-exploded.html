@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <title>How the Internet Crosses an Ocean</title>
-<script type="importmap">{"imports":{"three":"/engine/three.module.js"}}</script>
+<script type="importmap">{"imports":{"three":"../engine/three.module.js"}}</script>
 </head>
 <body>
 <script type="module">
 import * as T from "three";
-import { ExplainerStage } from "/core/runtime/stage.js";
-import { TAU, clamp, lerp, smoothstep, smootherstep, createRng, noise2D } from "/core/runtime/motion.js";
+import { ExplainerStage } from "../core/runtime/stage.js";
+import { TAU, clamp, lerp, smoothstep, smootherstep, createRng, noise2D } from "../core/runtime/motion.js";
 
 const beats = [
   [0, "How it works"], [4, "Under the street"], [9, "Inside the cable"],

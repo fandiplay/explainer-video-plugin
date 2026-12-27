@@ -4,15 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>The Thirtieth Domino</title>
-  <script type="importmap">{"imports":{"three":"/engine/three.module.js"}}</script>
+  <script type="importmap">{"imports":{"three":"../engine/three.module.js"}}</script>
 </head>
 <body>
 <script type="module">
 import * as THREE from "three";
-import { ExplainerStage } from "/core/runtime/stage.js";
-import { clamp, lerp, smoothstep, noise2D, createRng, TAU } from "/core/runtime/motion.js";
-import { createPhysicalWorld } from "/core/runtime/physical-world.js";
-import { resolveScene } from "/core/runtime/cinema.js";
+import { ExplainerStage } from "../core/runtime/stage.js";
+import { clamp, lerp, smoothstep, noise2D, createRng, TAU } from "../core/runtime/motion.js";
+import { createPhysicalWorld } from "../core/runtime/physical-world.js";
+import { resolveScene } from "../core/runtime/cinema.js";
 
 // World units are metres. Each clock marks the instant the previous tip arrives.
 const count = 30, growth = 1.3, firstHeight = .05, thickness = .13, gap = .54;
