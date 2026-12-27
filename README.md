@@ -18,3 +18,9 @@ Lihat `SKILL.md` untuk aturan main lengkap dan `styles/INDEX.md` untuk katalog.
 MIT, lihat `LICENSE`. Style dan core engine berasal dari
 [doorlessai/explainer-video](https://github.com/doorlessai/explainer-video)
 (Crazy Mei); packaging plugin, driver render Python, dan aligner VO oleh Arfan Arfandi.
+
+## Preview style
+Buka `preview.html` lewat server lokal dari root repo
+(`python3 -m http.server 8000`, lalu `localhost:8000/preview.html`).
+Mode ringan: daftar teks saja, satu style dirender sebagai satu frame statis
+pada detik pilihan (animasi mati), jadi tidak membebani HP.
