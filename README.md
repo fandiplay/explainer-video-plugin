@@ -13,3 +13,8 @@ suara selalu voice-over dari pengguna.
    tampilkan still preview, render MP4, dan laporkan bukti ffprobe.
 
 Lihat `SKILL.md` untuk aturan main lengkap dan `styles/INDEX.md` untuk katalog.
+
+## Lisensi & kredit
+MIT, lihat `LICENSE`. Style dan core engine berasal dari
+[doorlessai/explainer-video](https://github.com/doorlessai/explainer-video)
+(Crazy Mei); packaging plugin, driver render Python, dan aligner VO oleh Arfan Arfandi.
